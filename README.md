@@ -32,18 +32,20 @@ Make sure Python 3 is installed. Then run:
 - pip install -r requirements.txt
 - python server.py
 
-
 ## Project Structure
 
 secure-journal-frontend/
+│
 ├── backend/
 │   ├── blockchain_interact.py
-│   ├── stegano.py
+│   └── stegano.py
+│
 ├── src/
 │   ├── App.jsx
 │   ├── main.jsx
 │   ├── App.css
-│   ├── index.css
+│   └── index.css
+│
 ├── index.html
 ├── package.json
 ├── vite.config.js
