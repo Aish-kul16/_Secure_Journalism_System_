@@ -51,6 +51,7 @@ secure-journal-frontend/
 ├── vite.config.js
 └── README.md
 
+
 ## Future Enhancements
 - Add encryption before steganography for stronger security
 - Build a friendlier UI for people with no technical background
