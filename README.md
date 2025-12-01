@@ -35,21 +35,22 @@ Make sure Python 3 is installed. Then run:
 ## Project Structure
 
 secure-journal-frontend/
-│
-├── backend/
-│   ├── blockchain_interact.py
-│   └── stegano.py
-│
-├── src/
-│   ├── App.jsx
-│   ├── main.jsx
-│   ├── App.css
-│   └── index.css
-│
-├── index.html
-├── package.json
-├── vite.config.js
-└── README.md
+|
++-- backend/
+|   +-- blockchain_interact.py
+|   +-- stegano.py
+|
++-- src/
+|   +-- App.jsx
+|   +-- main.jsx
+|   +-- App.css
+|   +-- index.css
+|
++-- index.html
++-- package.json
++-- vite.config.js
++-- README.md
+
 
 
 ## Future Enhancements
